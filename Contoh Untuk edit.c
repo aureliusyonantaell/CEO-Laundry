@@ -7,9 +7,12 @@ typedef struct {
     const char *satuan;
 } AturanRentang;
 
+void tampilMenusemua(void){
+    printf("==YA GINI DEH==");
+}
 void tampil_header(void) {
     printf("=== APLIKASI ===\n");
-    
+}
 bool validasi_rentang(int nilai, int batas_bawah, int batas_atas) {
     if (batas_bawah > batas_atas) {
         return false;
